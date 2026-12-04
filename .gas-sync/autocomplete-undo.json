@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "jsconfig": {
+    "created": true
+  },
+  "settings": {
+    "fileCreated": false,
+    "directoryCreated": false,
+    "added": {
+      "files.exclude": [
+        ".gas-sync",
+        "jsconfig.json"
+      ],
+      "search.exclude": [
+        ".gas-sync",
+        "jsconfig.json"
+      ]
+    }
+  },
+  "typingsVersion": "2.0.8"
+}

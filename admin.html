@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>एडमिन | वासु फ़र्नीचर वर्कशॉप</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600&family=Yatra+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="hdr"></div>
+<main><div class="page-title"><div class="wrap"><h1>एडमिन पैनल</h1></div></div>
+<section><div class="wrap">
+<form id="login" style="max-width:380px"><h2>लॉगिन</h2>
+<label>एडमिन ID<input id="aid" autocomplete="username" required></label>
+<label>पासवर्ड<input id="apw" type="password" autocomplete="current-password" required></label>
+<button class="btn" type="submit">लॉगिन करें</button><small id="lmsg" role="status"></small></form>
+<div id="panel" hidden>
+<div class="btns" style="margin:0 0 20px;align-items:center"><b>कुल कोटेशन: <span id="count">0</span></b>
+<button class="btn" id="csv">Excel/CSV डाउनलोड</button>
+<button class="btn" id="sheet" style="background:var(--teal);border-color:var(--teal)">Google Sheet में खोलें</button>
+<button class="btn alt" id="out" style="color:var(--ink);border-color:var(--ink)">लॉगआउट</button></div>
+<div class="tbl"><table><thead><tr><th>समय</th><th>नाम</th><th>फ़ोन</th><th>जगह</th><th>काम</th><th>विवरण</th><th>स्थिति</th><th>नोट</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></div></section></main>
+<div id="ftr"></div><script src="js/script.js"></script><script src="js/admin.js"></script></body></html>
